@@ -1,0 +1,16 @@
+{
+  "name": "clean-service",
+  "version": "1.2.1",
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "eslint src",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "helmet": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
